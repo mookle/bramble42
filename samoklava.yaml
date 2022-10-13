@@ -38,17 +38,17 @@ points:
           key:
             column_net: P20
         ring:
-          stagger: 0.7 ky
+          stagger: 0.8 ky
           spread: kx
           key:
             column_net: P19
         middle:
-          stagger: 0.2 ky
+          stagger: 0.3 ky
           spread: kx
           key:
             column_net: P18
         index:
-          stagger: -0.2 ky
+          stagger: -0.5 ky
           spread: kx
           key:
             column_net: P15
