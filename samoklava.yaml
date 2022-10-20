@@ -48,12 +48,12 @@ points:
           key:
             column_net: P19
         middle:
-          stagger: 0.3 ky
+          stagger: 0.1 ky
           spread: kx
           key:
             column_net: P18
         index:
-          stagger: -0.5 ky
+          stagger: -0.6 ky
           spread: kx
           key:
             column_net: P15
@@ -73,7 +73,7 @@ points:
       anchor:
         ref: matrix_middle_bottom
         rotate: 0
-        shift: [0.3 kx, -2.94 ky]
+        shift: [0.3 kx, -3.04 ky]
       columns:
         near:
           stagger: ky
