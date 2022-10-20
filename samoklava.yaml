@@ -190,7 +190,7 @@ outlines:
         type: circle
         anchor:
           - ref: matrix_outer_top
-            shift: [0.5 kx, 0]
+            shift: [0.5 kx, -0.05 ky]
         radius: 1.05
       bottom_left:
         type: circle
@@ -202,7 +202,7 @@ outlines:
         type: circle
         anchor:
           - ref: matrix_inner_top
-            shift: [-0.5 kx, 0]
+            shift: [-0.5 kx, -0.05 ky]
         radius: 1.05
       palm:
         type: circle
