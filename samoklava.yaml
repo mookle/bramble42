@@ -208,7 +208,7 @@ outlines:
         type: circle
         anchor:
           - ref: thumbfan_near_thumb
-            shift: [0.7 kx, 0.2 ky]
+            shift: [0.68 kx, 0.1 ky]
         radius: 1.05
       thumb:
         type: circle
